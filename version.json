@@ -1,11 +1,11 @@
 {
-  "version": "1.2.27",
-  "last_updated": "2026-11-29 12:09:16",
+  "version": "1.2.28",
+  "last_updated": "2026-11-30 02:21:21",
   "changes": [
-    "Обновлено: 2026-11-29 12:09:16"
+    "Обновлено: 2026-11-30 02:21:21"
   ],
   "last_commit": {
-    "hash": "85e2a4a0aa39c1b35b22f29a72a53e50fccdef57",
+    "hash": "654bf6865c297dd6101e40e0ba17fa64f618e73f",
     "message": "Update index.html"
   }
 }
