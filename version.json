@@ -1,11 +1,11 @@
 {
-  "version": "1.2.35",
-  "last_updated": "2026-11-30 02:46:18",
+  "version": "1.2.36",
+  "last_updated": "2026-12-05 13:19:41",
   "changes": [
-    "Обновлено: 2026-11-30 02:46:18"
+    "Обновлено: 2026-12-05 13:19:41"
   ],
   "last_commit": {
-    "hash": "769abfa85d40a047afbff9d641c2f98841d879e4",
-    "message": "Update index.html"
+    "hash": "5814334b3daa900ef8322460907358d1eb176a35",
+    "message": "Add files via upload"
   }
 }
